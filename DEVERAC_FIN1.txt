@@ -1,0 +1,1214 @@
+Microsoft Windows [Version 10.0.22631.4751]
+(c) Microsoft Corporation. All rights reserved.
+
+C:\Windows\System32>start notepad
+
+C:\Windows\System32>start msedge
+
+C:\Windows\System32>start mspaint
+
+C:\Windows\System32>tasklist
+
+Image Name                     PID Session Name        Session#    Mem Usage
+========================= ======== ================ =========== ============
+System Idle Process              0 Services                   0          8 K
+System                           4 Services                   0      3,404 K
+Registry                       172 Services                   0     36,364 K
+smss.exe                       656 Services                   0      1,312 K
+csrss.exe                     1128 Services                   0      6,328 K
+wininit.exe                   1328 Services                   0      7,356 K
+csrss.exe                     1336 Console                    1      6,892 K
+services.exe                  1408 Services                   0     10,124 K
+lsass.exe                     1432 Services                   0     23,848 K
+winlogon.exe                  1504 Console                    1     11,872 K
+svchost.exe                   1628 Services                   0     34,692 K
+fontdrvhost.exe               1656 Console                    1     14,812 K
+fontdrvhost.exe               1664 Services                   0      4,528 K
+svchost.exe                   1768 Services                   0     14,508 K
+svchost.exe                   1880 Services                   0    103,156 K
+svchost.exe                   1908 Services                   0     11,320 K
+svchost.exe                   1916 Services                   0     30,384 K
+svchost.exe                   1924 Services                   0     42,052 K
+svchost.exe                   2024 Services                   0     10,884 K
+svchost.exe                   2032 Services                   0     33,272 K
+svchost.exe                   2040 Services                   0     16,604 K
+svchost.exe                   2204 Services                   0     11,144 K
+svchost.exe                   2476 Services                   0      9,260 K
+svchost.exe                   2540 Services                   0     12,748 K
+NVDisplay.Container.exe       2652 Services                   0     51,528 K
+dwm.exe                       2752 Console                    1     89,952 K
+atiesrxx.exe                  2920 Services                   0      7,796 K
+amdfendrsr.exe                2928 Services                   0      7,996 K
+svchost.exe                   3052 Services                   0     22,536 K
+atieclxx.exe                  3116 Console                    1     18,204 K
+svchost.exe                   3376 Services                   0     16,284 K
+NVDisplay.Container.exe       3512 Console                    1     67,808 K
+svchost.exe                   3608 Services                   0     18,448 K
+svchost.exe                   3652 Services                   0      7,228 K
+svchost.exe                   3848 Services                   0     20,940 K
+spoolsv.exe                   3940 Services                   0     17,000 K
+svchost.exe                   4024 Services                   0     22,336 K
+svchost.exe                   2628 Services                   0      8,328 K
+wlanext.exe                   4256 Services                   0      6,936 K
+conhost.exe                   4264 Services                   0     10,428 K
+AcerCentralService.exe        4416 Services                   0      5,808 K
+AcerDIAgent.exe               4428 Services                   0     23,476 K
+ADESv2Svc.exe                 4436 Services                   0      6,704 K
+AmdPpkgSvc.exe                4444 Services                   0      5,344 K
+AcerLightingService.exe       4452 Services                   0      9,924 K
+AcerServiceWrapper.exe        4472 Services                   0     21,176 K
+svchost.exe                   4480 Services                   0     14,764 K
+HidHideWatchdog.exe           4488 Services                   0      5,536 K
+nvcontainer.exe               4500 Services                   0     36,828 K
+RtkAudUService64.exe          4524 Services                   0     16,252 K
+AcerCCAgent.exe               4532 Services                   0     22,260 K
+svchost.exe                   4548 Services                   0     10,284 K
+OfficeClickToRun.exe          4568 Services                   0     63,800 K
+MsMpEng.exe                   4588 Services                   0    251,376 K
+MpDefenderCoreService.exe     4672 Services                   0     24,416 K
+AcerAgentService.exe          4976 Services                   0     15,636 K
+WmiPrvSE.exe                  5856 Services                   0     15,844 K
+AcerService.exe               6392 Services                   0     66,740 K
+conhost.exe                   6412 Services                   0     13,680 K
+unsecapp.exe                  6680 Services                   0      8,924 K
+sihost.exe                    7060 Console                    1     33,628 K
+svchost.exe                   7116 Console                    1     45,564 K
+svchost.exe                   7124 Console                    1      9,620 K
+svchost.exe                   3220 Console                    1      6,636 K
+ParkControl.exe               7184 Console                    1      4,616 K
+MSIAfterburner.exe            7272 Console                    1      9,352 K
+taskhostw.exe                 7524 Console                    1     21,028 K
+explorer.exe                  7688 Console                    1    202,228 K
+ACCUserPS.exe                 7628 Console                    1     12,636 K
+SearchHost.exe                8476 Console                    1    230,596 K
+StartMenuExperienceHost.e     8484 Console                    1    132,860 K
+Widgets.exe                   8560 Console                    1     51,136 K
+RuntimeBroker.exe             8580 Console                    1     34,312 K
+RuntimeBroker.exe             8676 Console                    1     48,384 K
+svchost.exe                   8736 Console                    1     20,136 K
+nvcontainer.exe               9048 Console                    1     39,360 K
+nvcontainer.exe               1580 Console                    1     73,560 K
+RtkAudUService64.exe          1428 Console                    1     15,776 K
+dllhost.exe                  10056 Console                    1     14,728 K
+ctfmon.exe                    9688 Console                    1     28,948 K
+AcerHardwareService.exe       5504 Console                    1     19,760 K
+unsecapp.exe                  2976 Console                    1      9,380 K
+svchost.exe                  10472 Console                    1     21,376 K
+NisSrv.exe                   10776 Services                   0     12,972 K
+RtkAudUService64.exe          4104 Console                    1     18,248 K
+RTSS.exe                      6960 Console                    1      4,700 K
+EncoderServer.exe             2460 Console                    1      2,328 K
+TabletDriverCenter.exe        6404 Console                    1     14,880 K
+RTSSHooksLoader64.exe         3276 Console                    1      1,356 K
+TextInputHost.exe            10572 Console                    1     81,412 K
+steam.exe                    11464 Console                    1     73,904 K
+AcerDeviceInfoAgentServic    11648 Services                   0     22,132 K
+ADESv2BW.exe                 11692 Services                   0      8,548 K
+steamwebhelper.exe           11760 Console                    1    128,936 K
+steamservice.exe             11792 Services                   0     17,380 K
+steamwebhelper.exe           11896 Console                    1     13,448 K
+steamwebhelper.exe           11992 Console                    1     70,820 K
+steamwebhelper.exe           12152 Console                    1     27,236 K
+steamwebhelper.exe           11328 Console                    1     23,968 K
+steamwebhelper.exe            7888 Console                    1    371,320 K
+DELUX.exe                     5712 Console                    1     45,432 K
+steamwebhelper.exe            8400 Console                    1     44,696 K
+NitroSense.exe                5820 Console                    1    154,548 K
+svchost.exe                  12440 Services                   0     32,056 K
+NitroSense.exe               12540 Console                    1     92,068 K
+NitroSense.exe               12604 Console                    1     50,404 K
+NitroSense.exe               12692 Console                    1    143,744 K
+RadeonSoftware.exe           12368 Console                    1     59,480 K
+CPUMetricsServer.exe          2552 Console                    1      2,852 K
+cncmd.exe                    11148 Console                    1      1,400 K
+cmd.exe                       2580 Console                    1      3,112 K
+conhost.exe                   2968 Console                    1      2,072 K
+AMDRSServ.exe                13280 Console                    1      6,148 K
+AMDRSSrcExt.exe              10940 Console                    1     13,352 K
+amdow.exe                     5896 Console                    1      1,364 K
+svchost.exe                  15056 Console                    1     18,812 K
+WidgetService.exe             3892 Console                    1     24,088 K
+msedgewebview2.exe            8888 Console                    1     21,796 K
+msedgewebview2.exe           13132 Console                    1     12,564 K
+msedgewebview2.exe            7948 Console                    1     10,752 K
+msedgewebview2.exe           14760 Console                    1     11,824 K
+msedgewebview2.exe           14788 Console                    1      5,792 K
+msedgewebview2.exe            7044 Console                    1      9,696 K
+HostAppServiceUpdater.exe    12624 Console                    1      2,952 K
+svchost.exe                   9740 Services                   0      8,160 K
+BraveUpdate.exe              13648 Services                   0      4,764 K
+BraveCrashHandler.exe        13088 Services                   0      2,140 K
+BraveCrashHandler64.exe       1992 Services                   0      1,784 K
+svchost.exe                   4848 Services                   0     11,380 K
+StorPSCTL.exe                 3760 Console                    1      7,464 K
+ShellExperienceHost.exe       3956 Console                    1     72,012 K
+RuntimeBroker.exe             2828 Console                    1     26,004 K
+svchost.exe                   1132 Services                   0     25,136 K
+SystemSettingsBroker.exe      2244 Console                    1     36,856 K
+svchost.exe                  13464 Console                    1      9,652 K
+svchost.exe                  13176 Services                   0    165,460 K
+WmiPrvSE.exe                  2000 Services                   0     11,664 K
+svchost.exe                  12384 Services                   0      8,196 K
+brave.exe                     7812 Console                    1    294,820 K
+brave.exe                     4544 Console                    1      9,812 K
+brave.exe                    13448 Console                    1    361,652 K
+brave.exe                    15900 Console                    1     57,312 K
+brave.exe                     7360 Console                    1     22,252 K
+brave.exe                     2172 Console                    1     99,504 K
+brave.exe                    14260 Console                    1    747,808 K
+brave.exe                    14420 Console                    1    265,000 K
+brave.exe                     2996 Console                    1     62,576 K
+brave.exe                    16080 Console                    1    142,568 K
+brave.exe                    15640 Console                    1     22,940 K
+audiodg.exe                  16192 Services                   0     20,376 K
+brave.exe                    15156 Console                    1    114,340 K
+brave.exe                     6620 Console                    1     59,564 K
+brave.exe                    13500 Console                    1    234,584 K
+brave.exe                    10048 Console                    1     30,856 K
+brave.exe                     6132 Console                    1     51,388 K
+cmd.exe                      15284 Console                    1     21,020 K
+conhost.exe                  13144 Console                    1     22,920 K
+dllhost.exe                   8696 Console                    1      9,696 K
+WINWORD.EXE                   7848 Console                    1    162,568 K
+aimgr.exe                    16716 Console                    1     31,712 K
+ai.exe                       16880 Console                    1     38,228 K
+WmiPrvSE.exe                 17272 Services                   0     12,600 K
+msedge.exe                   17216 Console                    1    198,436 K
+msedge.exe                   15864 Console                    1      9,944 K
+msedge.exe                   16568 Console                    1    102,688 K
+msedge.exe                   16696 Console                    1     42,232 K
+msedge.exe                   14608 Console                    1     18,328 K
+msedge.exe                   10024 Console                    1     51,496 K
+msedge.exe                   14172 Console                    1    162,112 K
+msedge.exe                   15468 Console                    1     14,876 K
+msedge.exe                    2512 Console                    1    171,644 K
+msedge.exe                   13484 Console                    1     65,244 K
+msedge.exe                   13768 Console                    1     32,356 K
+msedge.exe                   13120 Console                    1     19,200 K
+msedge.exe                   15660 Console                    1     17,140 K
+svchost.exe                  14668 Services                   0      5,912 K
+mspaint.exe                   3728 Console                    1    142,720 K
+tasklist.exe                 14312 Console                    1      9,496 K
+
+C:\Windows\System32>tasklist /v /fi "PID gt 500" /fi "PID gt 1000" /fi "PID gt 5000"
+
+Image Name                     PID Session Name        Session#    Mem Usage Status          User Name                                              CPU Time Window Title
+========================= ======== ================ =========== ============ =============== ================================================== ============ ========================================================================
+WmiPrvSE.exe                  5856 Services                   0     15,844 K Unknown         NT AUTHORITY\SYSTEM                                     0:00:00 N/A
+AcerService.exe               6392 Services                   0     66,740 K Unknown         NT AUTHORITY\SYSTEM                                     0:00:01 N/A
+conhost.exe                   6412 Services                   0     13,680 K Unknown         NT AUTHORITY\SYSTEM                                     0:00:00 N/A
+unsecapp.exe                  6680 Services                   0      8,924 K Unknown         NT AUTHORITY\SYSTEM                                     0:00:00 N/A
+sihost.exe                    7060 Console                    1     33,620 K Running         LAPTOP-4C9ATHK0\zench                                   0:00:00 N/A
+svchost.exe                   7116 Console                    1     45,564 K Running         LAPTOP-4C9ATHK0\zench                                   0:00:00 Windows Push Notifications Platform
+svchost.exe                   7124 Console                    1      9,620 K Unknown         LAPTOP-4C9ATHK0\zench                                   0:00:00 N/A
+ParkControl.exe               7184 Console                    1      4,616 K Running         LAPTOP-4C9ATHK0\zench                                   0:00:00 WndName-{7298c6b8-835f-4234-8054-49925ccd4038}
+MSIAfterburner.exe            7272 Console                    1      9,352 K Running         LAPTOP-4C9ATHK0\zench                                   0:00:12 DIEmWin
+taskhostw.exe                 7524 Console                    1     21,028 K Running         LAPTOP-4C9ATHK0\zench                                   0:00:00 Task Host Window
+explorer.exe                  7688 Console                    1    202,240 K Running         LAPTOP-4C9ATHK0\zench                                   0:00:04 New tab
+ACCUserPS.exe                 7628 Console                    1     12,636 K Running         LAPTOP-4C9ATHK0\zench                                   0:00:00 i3dMessageOnlyWindow
+SearchHost.exe                8476 Console                    1    230,596 K Running         LAPTOP-4C9ATHK0\zench                                   0:00:01 Search
+StartMenuExperienceHost.e     8484 Console                    1    132,840 K Running         LAPTOP-4C9ATHK0\zench                                   0:00:00 Start
+Widgets.exe                   8560 Console                    1     51,136 K Running         LAPTOP-4C9ATHK0\zench                                   0:00:00 N/A
+RuntimeBroker.exe             8580 Console                    1     34,216 K Running         LAPTOP-4C9ATHK0\zench                                   0:00:00 OleMainThreadWndName
+RuntimeBroker.exe             8676 Console                    1     48,368 K Running         LAPTOP-4C9ATHK0\zench                                   0:00:00 N/A
+svchost.exe                   8736 Console                    1     20,136 K Unknown         LAPTOP-4C9ATHK0\zench                                   0:00:00 N/A
+nvcontainer.exe               9048 Console                    1     39,360 K Running         NT AUTHORITY\SYSTEM                                     0:00:00 UxdService
+dllhost.exe                  10056 Console                    1     14,728 K Running         LAPTOP-4C9ATHK0\zench                                   0:00:00 OleMainThreadWndName
+ctfmon.exe                    9688 Console                    1     28,948 K Running         LAPTOP-4C9ATHK0\zench                                   0:00:00 N/A
+AcerHardwareService.exe       5504 Console                    1     19,760 K Running         NT AUTHORITY\SYSTEM                                     0:00:00 AcerHardwareService
+svchost.exe                  10472 Console                    1     21,472 K Running         LAPTOP-4C9ATHK0\zench                                   0:00:00 N/A
+NisSrv.exe                   10776 Services                   0     12,972 K Unknown         NT AUTHORITY\LOCAL SERVICE                              0:00:00 N/A
+RTSS.exe                      6960 Console                    1      4,692 K Running         LAPTOP-4C9ATHK0\zench                                   0:00:00 RTSS
+TabletDriverCenter.exe        6404 Console                    1     14,880 K Running         LAPTOP-4C9ATHK0\zench                                   0:00:00 N/A
+TextInputHost.exe            10572 Console                    1     81,412 K Running         LAPTOP-4C9ATHK0\zench                                   0:00:00 Windows Input Experience
+steam.exe                    11464 Console                    1     73,904 K Running         LAPTOP-4C9ATHK0\zench                                   0:00:01 Untitled
+AcerDeviceInfoAgentServic    11648 Services                   0     22,132 K Unknown         NT AUTHORITY\SYSTEM                                     0:00:00 N/A
+ADESv2BW.exe                 11692 Services                   0      8,548 K Unknown         NT AUTHORITY\SYSTEM                                     0:00:00 N/A
+steamwebhelper.exe           11760 Console                    1    128,936 K Running         LAPTOP-4C9ATHK0\zench                                   0:00:02 N/A
+steamservice.exe             11792 Services                   0     17,380 K Unknown         NT AUTHORITY\SYSTEM                                     0:00:00 N/A
+steamwebhelper.exe           11896 Console                    1     13,448 K Running         LAPTOP-4C9ATHK0\zench                                   0:00:00 N/A
+steamwebhelper.exe           11992 Console                    1     70,820 K Running         LAPTOP-4C9ATHK0\zench                                   0:00:00 N/A
+steamwebhelper.exe           12152 Console                    1     27,236 K Unknown         LAPTOP-4C9ATHK0\zench                                   0:00:00 N/A
+steamwebhelper.exe           11328 Console                    1     23,968 K Unknown         LAPTOP-4C9ATHK0\zench                                   0:00:00 N/A
+steamwebhelper.exe            7888 Console                    1    371,328 K Unknown         LAPTOP-4C9ATHK0\zench                                   0:00:04 N/A
+DELUX.exe                     5712 Console                    1     45,432 K Running         LAPTOP-4C9ATHK0\zench                                   0:00:04 DELUX Gaming Driver
+steamwebhelper.exe            8400 Console                    1     44,696 K Unknown         LAPTOP-4C9ATHK0\zench                                   0:00:00 N/A
+NitroSense.exe                5820 Console                    1    154,560 K Running         LAPTOP-4C9ATHK0\zench                                   0:00:04 NitroSense
+svchost.exe                  12440 Services                   0     32,032 K Unknown         NT AUTHORITY\SYSTEM                                     0:00:00 N/A
+NitroSense.exe               12540 Console                    1     92,068 K Running         LAPTOP-4C9ATHK0\zench                                   0:00:00 N/A
+NitroSense.exe               12604 Console                    1     50,404 K Unknown         LAPTOP-4C9ATHK0\zench                                   0:00:00 N/A
+NitroSense.exe               12692 Console                    1    143,316 K Unknown         LAPTOP-4C9ATHK0\zench                                   0:00:04 N/A
+RadeonSoftware.exe           12368 Console                    1     59,480 K Running         LAPTOP-4C9ATHK0\zench                                   0:00:01 Radeonsoftware
+cncmd.exe                    11148 Console                    1      1,400 K Unknown         LAPTOP-4C9ATHK0\zench                                   0:00:00 N/A
+AMDRSServ.exe                13280 Console                    1      6,148 K Running         LAPTOP-4C9ATHK0\zench                                   0:00:00 GDI+ Window (AMDRSServ.exe)
+AMDRSSrcExt.exe              10940 Console                    1     13,352 K Running         LAPTOP-4C9ATHK0\zench                                   0:00:00 __wglDummyWindowFodder
+amdow.exe                     5896 Console                    1      1,364 K Running         LAPTOP-4C9ATHK0\zench                                   0:00:00 GDI+ Window (amdow.exe)
+svchost.exe                  15056 Console                    1     18,732 K Unknown         LAPTOP-4C9ATHK0\zench                                   0:00:00 N/A
+msedgewebview2.exe            8888 Console                    1     21,796 K Running         LAPTOP-4C9ATHK0\zench                                   0:00:00 N/A
+msedgewebview2.exe           13132 Console                    1     12,564 K Running         LAPTOP-4C9ATHK0\zench                                   0:00:00 N/A
+msedgewebview2.exe            7948 Console                    1     10,756 K Running         LAPTOP-4C9ATHK0\zench                                   0:00:00 N/A
+msedgewebview2.exe           14760 Console                    1     11,828 K Running         LAPTOP-4C9ATHK0\zench                                   0:00:00 OleMainThreadWndName
+msedgewebview2.exe           14788 Console                    1      5,796 K Unknown         LAPTOP-4C9ATHK0\zench                                   0:00:00 N/A
+msedgewebview2.exe            7044 Console                    1      9,700 K Unknown         LAPTOP-4C9ATHK0\zench                                   0:00:00 N/A
+HostAppServiceUpdater.exe    12624 Console                    1      2,952 K Running         LAPTOP-4C9ATHK0\zench                                   0:00:00 N/A
+svchost.exe                   9740 Services                   0      8,160 K Unknown         NT AUTHORITY\LOCAL SERVICE                              0:00:00 N/A
+BraveUpdate.exe              13648 Services                   0      4,764 K Unknown         NT AUTHORITY\SYSTEM                                     0:00:00 N/A
+BraveCrashHandler.exe        13088 Services                   0      2,140 K Unknown         NT AUTHORITY\SYSTEM                                     0:00:00 N/A
+svchost.exe                  13464 Console                    1      9,652 K Unknown         LAPTOP-4C9ATHK0\zench                                   0:00:00 N/A
+svchost.exe                  13176 Services                   0    165,360 K Unknown         NT AUTHORITY\SYSTEM                                     0:00:16 N/A
+svchost.exe                  12384 Services                   0      8,196 K Unknown         NT AUTHORITY\LOCAL SERVICE                              0:00:00 N/A
+brave.exe                     7812 Console                    1    294,804 K Running         LAPTOP-4C9ATHK0\zench                                   0:00:14 TeofiloRJ_FinLab2 - Google Drive - Brave
+brave.exe                    13448 Console                    1    356,688 K Running         LAPTOP-4C9ATHK0\zench                                   0:00:38 N/A
+brave.exe                    15900 Console                    1     57,468 K Running         LAPTOP-4C9ATHK0\zench                                   0:00:04 OleMainThreadWndName
+brave.exe                     7360 Console                    1     22,252 K Unknown         LAPTOP-4C9ATHK0\zench                                   0:00:00 N/A
+brave.exe                    14260 Console                    1    747,588 K Unknown         LAPTOP-4C9ATHK0\zench                                   0:01:46 N/A
+brave.exe                    14420 Console                    1    265,012 K Unknown         LAPTOP-4C9ATHK0\zench                                   0:00:02 N/A
+brave.exe                    16080 Console                    1    142,568 K Unknown         LAPTOP-4C9ATHK0\zench                                   0:00:01 N/A
+brave.exe                    15640 Console                    1     22,940 K Unknown         LAPTOP-4C9ATHK0\zench                                   0:00:00 N/A
+audiodg.exe                  16192 Services                   0     20,364 K Unknown         NT AUTHORITY\LOCAL SERVICE                              0:00:02 N/A
+brave.exe                    15156 Console                    1    114,344 K Unknown         LAPTOP-4C9ATHK0\zench                                   0:00:00 N/A
+brave.exe                     6620 Console                    1     59,564 K Unknown         LAPTOP-4C9ATHK0\zench                                   0:00:00 N/A
+brave.exe                    13500 Console                    1    236,728 K Unknown         LAPTOP-4C9ATHK0\zench                                   0:00:05 N/A
+brave.exe                    10048 Console                    1     30,856 K Unknown         LAPTOP-4C9ATHK0\zench                                   0:00:00 N/A
+brave.exe                     6132 Console                    1     51,372 K Unknown         LAPTOP-4C9ATHK0\zench                                   0:00:00 N/A
+cmd.exe                      15284 Console                    1     18,816 K Running         LAPTOP-4C9ATHK0\zench                                   0:00:00 Administrator: Command Prompt - tasklist  /v /fi "PID gt 500" /fi "PID g
+conhost.exe                  13144 Console                    1     23,152 K Running         LAPTOP-4C9ATHK0\zench                                   0:00:00 N/A
+dllhost.exe                   8696 Console                    1      9,696 K Running         LAPTOP-4C9ATHK0\zench                                   0:00:00 OleMainThreadWndName
+WINWORD.EXE                   7848 Console                    1    162,500 K Running         LAPTOP-4C9ATHK0\zench                                   0:00:01 Word
+aimgr.exe                    16716 Console                    1     31,712 K Unknown         LAPTOP-4C9ATHK0\zench                                   0:00:00 N/A
+ai.exe                       16880 Console                    1     38,228 K Unknown         LAPTOP-4C9ATHK0\zench                                   0:00:00 N/A
+WmiPrvSE.exe                 17272 Services                   0     13,536 K Unknown         NT AUTHORITY\NETWORK SERVICE                            0:00:00 N/A
+msedge.exe                   17216 Console                    1    196,936 K Running         LAPTOP-4C9ATHK0\zench                                   0:00:01 New tab - Profile 1 - Microsoft​ Edge
+msedge.exe                   15864 Console                    1      9,956 K Running         LAPTOP-4C9ATHK0\zench                                   0:00:00 N/A
+msedge.exe                   16568 Console                    1    102,776 K Running         LAPTOP-4C9ATHK0\zench                                   0:00:00 N/A
+msedge.exe                   16696 Console                    1     42,664 K Running         LAPTOP-4C9ATHK0\zench                                   0:00:00 OleMainThreadWndName
+msedge.exe                   14608 Console                    1     18,328 K Unknown         LAPTOP-4C9ATHK0\zench                                   0:00:00 N/A
+msedge.exe                   10024 Console                    1     53,028 K Unknown         LAPTOP-4C9ATHK0\zench                                   0:00:00 N/A
+msedge.exe                   14172 Console                    1    155,200 K Unknown         LAPTOP-4C9ATHK0\zench                                   0:00:00 N/A
+msedge.exe                   13484 Console                    1     65,076 K Unknown         LAPTOP-4C9ATHK0\zench                                   0:00:00 N/A
+msedge.exe                   13768 Console                    1     32,368 K Unknown         LAPTOP-4C9ATHK0\zench                                   0:00:00 N/A
+msedge.exe                   15660 Console                    1     17,160 K Unknown         LAPTOP-4C9ATHK0\zench                                   0:00:00 N/A
+svchost.exe                  14668 Services                   0      5,912 K Unknown         NT AUTHORITY\SYSTEM                                     0:00:00 N/A
+tasklist.exe                 15036 Console                    1     10,744 K Unknown         LAPTOP-4C9ATHK0\zench                                   0:00:00 N/A
+
+C:\Windows\System32>taskkill /IM notepad.exe /F
+SUCCESS: The process "Notepad.exe" with PID 8748 has been terminated.
+
+C:\Windows\System32>taskill /PID 3728 /PID 7848 /F
+'taskill' is not recognized as an internal or external command,
+operable program or batch file.
+
+C:\Windows\System32>tasKkill /PID 3728 /PID 7848 /F
+SUCCESS: The process with PID 7848 has been terminated.
+SUCCESS: The process with PID 3728 has been terminated.
+
+C:\Windows\System32>tasklist /fo csv
+"Image Name","PID","Session Name","Session#","Mem Usage"
+"System Idle Process","0","Services","0","8 K"
+"System","4","Services","0","3,412 K"
+"Registry","172","Services","0","36,320 K"
+"smss.exe","656","Services","0","1,312 K"
+"csrss.exe","1128","Services","0","6,280 K"
+"wininit.exe","1328","Services","0","7,356 K"
+"csrss.exe","1336","Console","1","6,852 K"
+"services.exe","1408","Services","0","10,108 K"
+"lsass.exe","1432","Services","0","23,788 K"
+"winlogon.exe","1504","Console","1","11,892 K"
+"svchost.exe","1628","Services","0","34,720 K"
+"fontdrvhost.exe","1656","Console","1","14,772 K"
+"fontdrvhost.exe","1664","Services","0","4,528 K"
+"svchost.exe","1768","Services","0","14,584 K"
+"svchost.exe","1880","Services","0","98,564 K"
+"svchost.exe","1908","Services","0","11,320 K"
+"svchost.exe","1916","Services","0","30,424 K"
+"svchost.exe","1924","Services","0","44,904 K"
+"svchost.exe","2024","Services","0","10,848 K"
+"svchost.exe","2032","Services","0","33,204 K"
+"svchost.exe","2040","Services","0","16,612 K"
+"svchost.exe","2204","Services","0","11,064 K"
+"svchost.exe","2476","Services","0","9,296 K"
+"svchost.exe","2540","Services","0","12,676 K"
+"NVDisplay.Container.exe","2652","Services","0","52,296 K"
+"dwm.exe","2752","Console","1","90,816 K"
+"atiesrxx.exe","2920","Services","0","7,816 K"
+"amdfendrsr.exe","2928","Services","0","8,016 K"
+"svchost.exe","3052","Services","0","23,372 K"
+"atieclxx.exe","3116","Console","1","18,180 K"
+"svchost.exe","3376","Services","0","17,180 K"
+"NVDisplay.Container.exe","3512","Console","1","68,228 K"
+"svchost.exe","3608","Services","0","18,336 K"
+"svchost.exe","3652","Services","0","10,728 K"
+"svchost.exe","3848","Services","0","20,940 K"
+"spoolsv.exe","3940","Services","0","17,016 K"
+"svchost.exe","4024","Services","0","22,376 K"
+"svchost.exe","2628","Services","0","8,360 K"
+"wlanext.exe","4256","Services","0","6,952 K"
+"conhost.exe","4264","Services","0","10,448 K"
+"AcerCentralService.exe","4416","Services","0","5,932 K"
+"AcerDIAgent.exe","4428","Services","0","23,492 K"
+"ADESv2Svc.exe","4436","Services","0","6,720 K"
+"AmdPpkgSvc.exe","4444","Services","0","5,360 K"
+"AcerLightingService.exe","4452","Services","0","9,940 K"
+"AcerServiceWrapper.exe","4472","Services","0","21,172 K"
+"svchost.exe","4480","Services","0","14,836 K"
+"HidHideWatchdog.exe","4488","Services","0","5,548 K"
+"nvcontainer.exe","4500","Services","0","36,828 K"
+"RtkAudUService64.exe","4524","Services","0","16,216 K"
+"AcerCCAgent.exe","4532","Services","0","22,276 K"
+"svchost.exe","4548","Services","0","10,324 K"
+"OfficeClickToRun.exe","4568","Services","0","63,772 K"
+"MsMpEng.exe","4588","Services","0","247,424 K"
+"MpDefenderCoreService.exe","4672","Services","0","24,412 K"
+"AcerAgentService.exe","4976","Services","0","15,652 K"
+"WmiPrvSE.exe","5856","Services","0","15,848 K"
+"AcerService.exe","6392","Services","0","66,760 K"
+"conhost.exe","6412","Services","0","13,680 K"
+"unsecapp.exe","6680","Services","0","8,920 K"
+"sihost.exe","7060","Console","1","33,688 K"
+"svchost.exe","7116","Console","1","45,632 K"
+"svchost.exe","7124","Console","1","9,636 K"
+"svchost.exe","3220","Console","1","6,652 K"
+"ParkControl.exe","7184","Console","1","4,716 K"
+"MSIAfterburner.exe","7272","Console","1","10,076 K"
+"taskhostw.exe","7524","Console","1","21,016 K"
+"explorer.exe","7688","Console","1","202,772 K"
+"ACCUserPS.exe","7628","Console","1","12,652 K"
+"SearchHost.exe","8476","Console","1","237,044 K"
+"StartMenuExperienceHost.exe","8484","Console","1","138,076 K"
+"Widgets.exe","8560","Console","1","51,144 K"
+"RuntimeBroker.exe","8580","Console","1","36,564 K"
+"RuntimeBroker.exe","8676","Console","1","55,608 K"
+"svchost.exe","8736","Console","1","20,120 K"
+"nvcontainer.exe","9048","Console","1","39,364 K"
+"nvcontainer.exe","1580","Console","1","91,568 K"
+"RtkAudUService64.exe","1428","Console","1","15,760 K"
+"dllhost.exe","10056","Console","1","14,740 K"
+"ctfmon.exe","9688","Console","1","29,060 K"
+"AcerHardwareService.exe","5504","Console","1","19,776 K"
+"unsecapp.exe","2976","Console","1","9,388 K"
+"svchost.exe","10472","Console","1","21,444 K"
+"NisSrv.exe","10776","Services","0","12,980 K"
+"RtkAudUService64.exe","4104","Console","1","18,204 K"
+"RTSS.exe","6960","Console","1","4,896 K"
+"EncoderServer.exe","2460","Console","1","2,372 K"
+"TabletDriverCenter.exe","6404","Console","1","14,896 K"
+"RTSSHooksLoader64.exe","3276","Console","1","1,664 K"
+"TextInputHost.exe","10572","Console","1","81,396 K"
+"steam.exe","11464","Console","1","73,952 K"
+"AcerDeviceInfoAgentService.exe","11648","Services","0","22,148 K"
+"ADESv2BW.exe","11692","Services","0","8,548 K"
+"steamwebhelper.exe","11760","Console","1","128,964 K"
+"steamservice.exe","11792","Services","0","17,408 K"
+"steamwebhelper.exe","11896","Console","1","13,464 K"
+"steamwebhelper.exe","11992","Console","1","70,820 K"
+"steamwebhelper.exe","12152","Console","1","27,252 K"
+"steamwebhelper.exe","11328","Console","1","23,984 K"
+"steamwebhelper.exe","7888","Console","1","371,164 K"
+"DELUX.exe","5712","Console","1","45,460 K"
+"steamwebhelper.exe","8400","Console","1","44,728 K"
+"NitroSense.exe","5820","Console","1","153,876 K"
+"svchost.exe","12440","Services","0","31,992 K"
+"NitroSense.exe","12540","Console","1","92,068 K"
+"NitroSense.exe","12604","Console","1","50,428 K"
+"NitroSense.exe","12692","Console","1","142,364 K"
+"RadeonSoftware.exe","12368","Console","1","59,544 K"
+"CPUMetricsServer.exe","2552","Console","1","3,344 K"
+"cncmd.exe","11148","Console","1","1,452 K"
+"cmd.exe","2580","Console","1","3,204 K"
+"conhost.exe","2968","Console","1","2,144 K"
+"AMDRSServ.exe","13280","Console","1","6,424 K"
+"AMDRSSrcExt.exe","10940","Console","1","13,468 K"
+"amdow.exe","5896","Console","1","1,856 K"
+"svchost.exe","15056","Console","1","18,416 K"
+"WidgetService.exe","3892","Console","1","24,084 K"
+"msedgewebview2.exe","8888","Console","1","21,876 K"
+"msedgewebview2.exe","13132","Console","1","12,584 K"
+"msedgewebview2.exe","7948","Console","1","10,792 K"
+"msedgewebview2.exe","14760","Console","1","11,864 K"
+"msedgewebview2.exe","14788","Console","1","5,796 K"
+"msedgewebview2.exe","7044","Console","1","9,700 K"
+"HostAppServiceUpdater.exe","12624","Console","1","3,564 K"
+"svchost.exe","9740","Services","0","8,160 K"
+"BraveUpdate.exe","13648","Services","0","4,796 K"
+"BraveCrashHandler.exe","13088","Services","0","2,168 K"
+"BraveCrashHandler64.exe","1992","Services","0","1,804 K"
+"svchost.exe","4848","Services","0","11,412 K"
+"StorPSCTL.exe","3760","Console","1","7,624 K"
+"ShellExperienceHost.exe","3956","Console","1","71,992 K"
+"RuntimeBroker.exe","2828","Console","1","26,024 K"
+"svchost.exe","1132","Services","0","32,064 K"
+"SystemSettingsBroker.exe","2244","Console","1","36,868 K"
+"svchost.exe","13464","Console","1","9,668 K"
+"svchost.exe","13176","Services","0","154,720 K"
+"WmiPrvSE.exe","2000","Services","0","11,696 K"
+"svchost.exe","12384","Services","0","8,196 K"
+"brave.exe","7812","Console","1","294,012 K"
+"brave.exe","4544","Console","1","9,832 K"
+"brave.exe","13448","Console","1","353,900 K"
+"brave.exe","15900","Console","1","57,212 K"
+"brave.exe","7360","Console","1","22,280 K"
+"brave.exe","2172","Console","1","99,516 K"
+"brave.exe","14260","Console","1","733,660 K"
+"brave.exe","14420","Console","1","278,132 K"
+"brave.exe","2996","Console","1","62,384 K"
+"brave.exe","16080","Console","1","141,896 K"
+"brave.exe","15640","Console","1","22,916 K"
+"audiodg.exe","16192","Services","0","19,876 K"
+"brave.exe","15156","Console","1","114,364 K"
+"brave.exe","6620","Console","1","59,576 K"
+"brave.exe","13500","Console","1","240,192 K"
+"brave.exe","10048","Console","1","30,892 K"
+"brave.exe","6132","Console","1","51,428 K"
+"cmd.exe","15284","Console","1","18,784 K"
+"conhost.exe","13144","Console","1","23,388 K"
+"dllhost.exe","8696","Console","1","9,680 K"
+"WmiPrvSE.exe","17272","Services","0","13,680 K"
+"smartscreen.exe","17916","Console","1","11,216 K"
+"Taskmgr.exe","18016","Console","1","127,312 K"
+"msedge.exe","1064","Console","1","159,512 K"
+"msedge.exe","16128","Console","1","10,168 K"
+"msedge.exe","17816","Console","1","60,976 K"
+"msedge.exe","3948","Console","1","41,352 K"
+"msedge.exe","17116","Console","1","18,436 K"
+"msedge.exe","18084","Console","1","168,040 K"
+"msedge.exe","17292","Console","1","30,164 K"
+"msedge.exe","11736","Console","1","119,228 K"
+"tasklist.exe","6204","Console","1","9,484 K"
+
+C:\Windows\System32>schtasks /query
+
+Folder: \
+TaskName                                 Next Run Time          Status
+======================================== ====================== ===============
+AcerCMFirstRunTask2.5.22250              N/A                    Disabled
+AcerDeviceInfoAgentServiceDelayStart     N/A                    Ready
+AMD Install Manager - Check For Updates  08/11/2025 3:00:00 am  Ready
+AMDInstallLauncher                       N/A                    Ready
+AMDRyzenMasterSDKTask                    N/A                    Running
+AMDScoSupportTypeUpdate                  N/A                    Ready
+App Explorer                             N/A                    Running
+BraveSoftwareUpdateTaskMachineCore{C78AD N/A                    Disabled
+BraveSoftwareUpdateTaskMachineUA{ECF431C N/A                    Disabled
+CreateExplorerShellUnelevatedTask        N/A                    Ready
+DelayStartCareCenter                     N/A                    Ready
+DelayStartDeviceInfo                     N/A                    Ready
+DelayStartQuickAccess                    N/A                    Ready
+EqualizerAPOUpdateChecker                N/A                    Ready
+MicrosoftEdgeUpdateTaskMachineCore       N/A                    Disabled
+MicrosoftEdgeUpdateTaskMachineUA         N/A                    Disabled
+ModifyLinkUpdate                         N/A                    Ready
+MSIAfterburner                           N/A                    Running
+nefarius_HidHide_Updater                 N/A                    Disabled
+NitroSenseLauncher                       N/A                    Ready
+NVIDIA App SelfUpdate_{B2FE1952-0186-46C N/A                    Ready
+OneDrive Standalone Update Task-S-1-5-21 N/A                    Disabled
+ParkControl                              N/A                    Running
+StartCN                                  N/A                    Ready
+StartDVR                                 N/A                    Ready
+StorPSCTL                                N/A                    Running
+
+Folder: \GoogleSystem
+TaskName                                 Next Run Time          Status
+======================================== ====================== ===============
+INFO: There are no scheduled tasks presently available at your access level.
+
+Folder: \GoogleSystem\GoogleUpdater
+TaskName                                 Next Run Time          Status
+======================================== ====================== ===============
+GoogleUpdaterTaskSystem143.0.7482.0{5A79 07/11/2025 7:19:10 pm  Ready
+
+Folder: \Microsoft
+TaskName                                 Next Run Time          Status
+======================================== ====================== ===============
+INFO: There are no scheduled tasks presently available at your access level.
+
+Folder: \Microsoft\Office
+TaskName                                 Next Run Time          Status
+======================================== ====================== ===============
+Office Actions Server                    07/11/2025 8:00:00 pm  Ready
+Office Automatic Updates 2.0             08/11/2025 6:24:29 am  Ready
+Office Background Push Maintenance       08/11/2025 5:08:40 am  Ready
+Office ClickToRun Service Monitor        08/11/2025 9:43:40 am  Ready
+Office Feature Updates                   08/11/2025 12:05:53 am Ready
+Office Feature Updates Logon             N/A                    Ready
+Office Performance Monitor               N/A                    Ready
+
+Folder: \Microsoft\OneCore
+TaskName                                 Next Run Time          Status
+======================================== ====================== ===============
+INFO: There are no scheduled tasks presently available at your access level.
+
+Folder: \Microsoft\Windows
+TaskName                                 Next Run Time          Status
+======================================== ====================== ===============
+INFO: There are no scheduled tasks presently available at your access level.
+
+Folder: \Microsoft\Windows\.NET Framework
+TaskName                                 Next Run Time          Status
+======================================== ====================== ===============
+.NET Framework NGEN v4.0.30319           N/A                    Ready
+.NET Framework NGEN v4.0.30319 64        N/A                    Ready
+.NET Framework NGEN v4.0.30319 64 Critic N/A                    Disabled
+.NET Framework NGEN v4.0.30319 Critical  N/A                    Disabled
+
+Folder: \Microsoft\Windows\Active Directory Rights Management Services Client
+TaskName                                 Next Run Time          Status
+======================================== ====================== ===============
+AD RMS Rights Policy Template Management N/A                    Disabled
+AD RMS Rights Policy Template Management N/A                    Ready
+
+Folder: \Microsoft\Windows\AppID
+TaskName                                 Next Run Time          Status
+======================================== ====================== ===============
+EDP Policy Manager                       N/A                    Ready
+PolicyConverter                          N/A                    Ready
+VerifiedPublisherCertStoreCheck          N/A                    Ready
+
+Folder: \Microsoft\Windows\Application Experience
+TaskName                                 Next Run Time          Status
+======================================== ====================== ===============
+MareBackup                               N/A                    Ready
+Microsoft Compatibility Appraiser        N/A                    Disabled
+PcaPatchDbTask                           08/11/2025 3:33:10 am  Ready
+PcaWallpaperAppDetect                    09/11/2025 12:00:47 pm Ready
+SdbinstMergeDbTask                       N/A                    Ready
+StartupAppTask                           N/A                    Ready
+
+Folder: \Microsoft\Windows\ApplicationData
+TaskName                                 Next Run Time          Status
+======================================== ====================== ===============
+appuriverifierdaily                      N/A                    Ready
+appuriverifierinstall                    N/A                    Ready
+CleanupTemporaryState                    N/A                    Ready
+DsSvcCleanup                             N/A                    Ready
+
+Folder: \Microsoft\Windows\AppListBackup
+TaskName                                 Next Run Time          Status
+======================================== ====================== ===============
+Backup                                   N/A                    Ready
+BackupNonMaintenance                     15/11/2025 1:49:18 am  Ready
+
+Folder: \Microsoft\Windows\AppxDeploymentClient
+TaskName                                 Next Run Time          Status
+======================================== ====================== ===============
+Pre-staged app cleanup                   N/A                    Disabled
+UCPD velocity                            N/A                    Ready
+
+Folder: \Microsoft\Windows\Autochk
+TaskName                                 Next Run Time          Status
+======================================== ====================== ===============
+Proxy                                    N/A                    Disabled
+
+Folder: \Microsoft\Windows\BitLocker
+TaskName                                 Next Run Time          Status
+======================================== ====================== ===============
+BitLocker Encrypt All Drives             N/A                    Ready
+BitLocker MDM policy Refresh             N/A                    Ready
+
+Folder: \Microsoft\Windows\Bluetooth
+TaskName                                 Next Run Time          Status
+======================================== ====================== ===============
+UninstallDeviceTask                      N/A                    Ready
+
+Folder: \Microsoft\Windows\BrokerInfrastructure
+TaskName                                 Next Run Time          Status
+======================================== ====================== ===============
+BgTaskRegistrationMaintenanceTask        N/A                    Ready
+
+Folder: \Microsoft\Windows\capabilityaccessmanager
+TaskName                                 Next Run Time          Status
+======================================== ====================== ===============
+maintenancetasks                         N/A                    Ready
+
+Folder: \Microsoft\Windows\CertificateServicesClient
+TaskName                                 Next Run Time          Status
+======================================== ====================== ===============
+AikCertEnrollTask                        N/A                    Ready
+CryptoPolicyTask                         N/A                    Ready
+KeyPreGenTask                            N/A                    Ready
+SystemTask                               N/A                    Ready
+UserTask                                 N/A                    Ready
+UserTask-Roam                            N/A                    Ready
+
+Folder: \Microsoft\Windows\Chkdsk
+TaskName                                 Next Run Time          Status
+======================================== ====================== ===============
+ProactiveScan                            N/A                    Ready
+SyspartRepair                            N/A                    Ready
+
+Folder: \Microsoft\Windows\Clip
+TaskName                                 Next Run Time          Status
+======================================== ====================== ===============
+License Validation                       N/A                    Disabled
+
+Folder: \Microsoft\Windows\CloudExperienceHost
+TaskName                                 Next Run Time          Status
+======================================== ====================== ===============
+CreateObjectTask                         N/A                    Ready
+
+Folder: \Microsoft\Windows\CloudRestore
+TaskName                                 Next Run Time          Status
+======================================== ====================== ===============
+Backup                                   08/11/2025 8:05:53 pm  Ready
+Restore                                  N/A                    Ready
+
+Folder: \Microsoft\Windows\ConsentUX
+TaskName                                 Next Run Time          Status
+======================================== ====================== ===============
+INFO: There are no scheduled tasks presently available at your access level.
+
+Folder: \Microsoft\Windows\ConsentUX\UnifiedConsent
+TaskName                                 Next Run Time          Status
+======================================== ====================== ===============
+UnifiedConsentSyncTask                   25/11/2025 12:00:00 pm Ready
+
+Folder: \Microsoft\Windows\Customer Experience Improvement Program
+TaskName                                 Next Run Time          Status
+======================================== ====================== ===============
+Consolidator                             N/A                    Disabled
+UsbCeip                                  N/A                    Disabled
+
+Folder: \Microsoft\Windows\Data Integrity Scan
+TaskName                                 Next Run Time          Status
+======================================== ====================== ===============
+Data Integrity Check And Scan            07/11/2025 11:49:28 pm Ready
+Data Integrity Scan                      N/A                    Ready
+Data Integrity Scan for Crash Recovery   N/A                    Ready
+
+Folder: \Microsoft\Windows\Defrag
+TaskName                                 Next Run Time          Status
+======================================== ====================== ===============
+ScheduledDefrag                          N/A                    Ready
+
+Folder: \Microsoft\Windows\Device Information
+TaskName                                 Next Run Time          Status
+======================================== ====================== ===============
+Device                                   N/A                    Disabled
+Device User                              N/A                    Ready
+
+Folder: \Microsoft\Windows\Device Setup
+TaskName                                 Next Run Time          Status
+======================================== ====================== ===============
+Metadata Refresh                         N/A                    Ready
+
+Folder: \Microsoft\Windows\DeviceDirectoryClient
+TaskName                                 Next Run Time          Status
+======================================== ====================== ===============
+HandleCommand                            N/A                    Ready
+HandleWnsCommand                         N/A                    Ready
+IntegrityCheck                           11/11/2025 6:41:44 am  Ready
+LocateCommandUserSession                 N/A                    Ready
+RegisterDeviceAccountChange              N/A                    Ready
+RegisterDeviceLocationRightsChange       N/A                    Disabled
+RegisterDevicePeriodic24                 N/A                    Disabled
+RegisterDevicePolicyChange               N/A                    Ready
+RegisterDeviceProtectionStateChanged     N/A                    Ready
+RegisterDeviceSettingChange              N/A                    Ready
+RegisterDeviceWnsFallback                N/A                    Ready
+RegisterUserDevice                       N/A                    Ready
+
+Folder: \Microsoft\Windows\Diagnosis
+TaskName                                 Next Run Time          Status
+======================================== ====================== ===============
+RecommendedTroubleshootingScanner        N/A                    Ready
+Scheduled                                N/A                    Ready
+
+Folder: \Microsoft\Windows\DirectX
+TaskName                                 Next Run Time          Status
+======================================== ====================== ===============
+DirectXDatabaseUpdater                   N/A                    Ready
+DXGIAdapterCache                         N/A                    Ready
+
+Folder: \Microsoft\Windows\DiskCleanup
+TaskName                                 Next Run Time          Status
+======================================== ====================== ===============
+SilentCleanup                            N/A                    Ready
+
+Folder: \Microsoft\Windows\DiskDiagnostic
+TaskName                                 Next Run Time          Status
+======================================== ====================== ===============
+Microsoft-Windows-DiskDiagnosticDataColl N/A                    Disabled
+Microsoft-Windows-DiskDiagnosticResolver N/A                    Disabled
+
+Folder: \Microsoft\Windows\DiskFootprint
+TaskName                                 Next Run Time          Status
+======================================== ====================== ===============
+Diagnostics                              N/A                    Ready
+StorageSense                             N/A                    Ready
+
+Folder: \Microsoft\Windows\DUSM
+TaskName                                 Next Run Time          Status
+======================================== ====================== ===============
+dusmtask                                 N/A                    Ready
+
+Folder: \Microsoft\Windows\EDP
+TaskName                                 Next Run Time          Status
+======================================== ====================== ===============
+EDP App Launch Task                      N/A                    Ready
+EDP Auth Task                            N/A                    Ready
+EDP Inaccessible Credentials Task        N/A                    Ready
+StorageCardEncryption Task               N/A                    Ready
+
+Folder: \Microsoft\Windows\ExploitGuard
+TaskName                                 Next Run Time          Status
+======================================== ====================== ===============
+ExploitGuard MDM policy Refresh          N/A                    Ready
+
+Folder: \Microsoft\Windows\Feedback
+TaskName                                 Next Run Time          Status
+======================================== ====================== ===============
+INFO: There are no scheduled tasks presently available at your access level.
+
+Folder: \Microsoft\Windows\Feedback\Siuf
+TaskName                                 Next Run Time          Status
+======================================== ====================== ===============
+DmClient                                 N/A                    Disabled
+DmClientOnScenarioDownload               N/A                    Disabled
+
+Folder: \Microsoft\Windows\FileHistory
+TaskName                                 Next Run Time          Status
+======================================== ====================== ===============
+File History (maintenance mode)          N/A                    Ready
+
+Folder: \Microsoft\Windows\Flighting
+TaskName                                 Next Run Time          Status
+======================================== ====================== ===============
+INFO: There are no scheduled tasks presently available at your access level.
+
+Folder: \Microsoft\Windows\Flighting\FeatureConfig
+TaskName                                 Next Run Time          Status
+======================================== ====================== ===============
+BootstrapUsageDataReporting              N/A                    Disabled
+ReconcileFeatures                        N/A                    Ready
+UsageDataFlushing                        N/A                    Ready
+UsageDataReporting                       N/A                    Ready
+
+Folder: \Microsoft\Windows\Flighting\OneSettings
+TaskName                                 Next Run Time          Status
+======================================== ====================== ===============
+RefreshCache                             07/11/2025 7:53:34 pm  Ready
+
+Folder: \Microsoft\Windows\Input
+TaskName                                 Next Run Time          Status
+======================================== ====================== ===============
+InputSettingsRestoreDataAvailable        N/A                    Ready
+LocalUserSyncDataAvailable               N/A                    Ready
+MouseSyncDataAvailable                   N/A                    Ready
+PenSyncDataAvailable                     N/A                    Ready
+syncpensettings                          N/A                    Ready
+TouchpadSyncDataAvailable                N/A                    Ready
+
+Folder: \Microsoft\Windows\InstallService
+TaskName                                 Next Run Time          Status
+======================================== ====================== ===============
+RestoreDevice                            N/A                    Ready
+ScanForUpdates                           08/11/2025 9:59:38 am  Ready
+ScanForUpdatesAsUser                     N/A                    Ready
+SmartRetry                               07/11/2025 10:42:52 pm Ready
+WakeUpAndContinueUpdates                 N/A                    Disabled
+WakeUpAndScanForUpdates                  N/A                    Disabled
+
+Folder: \Microsoft\Windows\International
+TaskName                                 Next Run Time          Status
+======================================== ====================== ===============
+Synchronize Language Settings            N/A                    Ready
+
+Folder: \Microsoft\Windows\Kernel
+TaskName                                 Next Run Time          Status
+======================================== ====================== ===============
+La57Cleanup                              N/A                    Ready
+
+Folder: \Microsoft\Windows\LanguageComponentsInstaller
+TaskName                                 Next Run Time          Status
+======================================== ====================== ===============
+Installation                             N/A                    Ready
+ReconcileLanguageResources               N/A                    Ready
+Uninstallation                           N/A                    Disabled
+
+Folder: \Microsoft\Windows\License Manager
+TaskName                                 Next Run Time          Status
+======================================== ====================== ===============
+TempSignedLicenseExchange                N/A                    Ready
+
+Folder: \Microsoft\Windows\Live
+TaskName                                 Next Run Time          Status
+======================================== ====================== ===============
+INFO: There are no scheduled tasks presently available at your access level.
+
+Folder: \Microsoft\Windows\Location
+TaskName                                 Next Run Time          Status
+======================================== ====================== ===============
+Notifications                            N/A                    Ready
+WindowsActionDialog                      N/A                    Ready
+
+Folder: \Microsoft\Windows\Maintenance
+TaskName                                 Next Run Time          Status
+======================================== ====================== ===============
+WinSAT                                   N/A                    Ready
+
+Folder: \Microsoft\Windows\Management
+TaskName                                 Next Run Time          Status
+======================================== ====================== ===============
+INFO: There are no scheduled tasks presently available at your access level.
+
+Folder: \Microsoft\Windows\Management\Autopilot
+TaskName                                 Next Run Time          Status
+======================================== ====================== ===============
+DetectHardwareChange                     N/A                    Disabled
+RemediateHardwareChange                  N/A                    Disabled
+
+Folder: \Microsoft\Windows\Management\Provisioning
+TaskName                                 Next Run Time          Status
+======================================== ====================== ===============
+Cellular                                 N/A                    Ready
+Logon                                    N/A                    Ready
+MdmDiagnosticsCleanup                    N/A                    Disabled
+Retry                                    N/A                    Disabled
+RunOnReboot                              N/A                    Disabled
+
+Folder: \Microsoft\Windows\Maps
+TaskName                                 Next Run Time          Status
+======================================== ====================== ===============
+MapsToastTask                            N/A                    Ready
+MapsUpdateTask                           N/A                    Disabled
+
+Folder: \Microsoft\Windows\MemoryDiagnostic
+TaskName                                 Next Run Time          Status
+======================================== ====================== ===============
+ProcessMemoryDiagnosticEvents            N/A                    Ready
+RunFullMemoryDiagnostic                  N/A                    Disabled
+
+Folder: \Microsoft\Windows\MUI
+TaskName                                 Next Run Time          Status
+======================================== ====================== ===============
+LPRemove                                 N/A                    Ready
+
+Folder: \Microsoft\Windows\Multimedia
+TaskName                                 Next Run Time          Status
+======================================== ====================== ===============
+SystemSoundsService                      N/A                    Running
+
+Folder: \Microsoft\Windows\NetTrace
+TaskName                                 Next Run Time          Status
+======================================== ====================== ===============
+GatherNetworkInfo                        N/A                    Disabled
+
+Folder: \Microsoft\Windows\NlaSvc
+TaskName                                 Next Run Time          Status
+======================================== ====================== ===============
+WiFiTask                                 N/A                    Ready
+
+Folder: \Microsoft\Windows\PI
+TaskName                                 Next Run Time          Status
+======================================== ====================== ===============
+Secure-Boot-Update                       08/11/2025 6:00:00 am  Ready
+SecureBootEncodeUEFI                     01/01/2026 12:00:00 pm Ready
+Sqm-Tasks                                N/A                    Disabled
+
+Folder: \Microsoft\Windows\PLA
+TaskName                                 Next Run Time          Status
+======================================== ====================== ===============
+INFO: There are no scheduled tasks presently available at your access level.
+
+Folder: \Microsoft\Windows\Plug and Play
+TaskName                                 Next Run Time          Status
+======================================== ====================== ===============
+Device Install Group Policy              N/A                    Ready
+Device Install Reboot Required           N/A                    Ready
+Sysprep Generalize Drivers               N/A                    Ready
+
+Folder: \Microsoft\Windows\Power Efficiency Diagnostics
+TaskName                                 Next Run Time          Status
+======================================== ====================== ===============
+AnalyzeSystem                            N/A                    Ready
+
+Folder: \Microsoft\Windows\Printing
+TaskName                                 Next Run Time          Status
+======================================== ====================== ===============
+EduPrintProv                             N/A                    Ready
+PrinterCleanupTask                       30/11/2025 12:00:00 pm Ready
+PrintJobCleanupTask                      N/A                    Disabled
+
+Folder: \Microsoft\Windows\PushToInstall
+TaskName                                 Next Run Time          Status
+======================================== ====================== ===============
+LoginCheck                               N/A                    Disabled
+Registration                             08/11/2025 6:02:52 pm  Ready
+
+Folder: \Microsoft\Windows\Ras
+TaskName                                 Next Run Time          Status
+======================================== ====================== ===============
+MobilityManager                          N/A                    Ready
+
+Folder: \Microsoft\Windows\RecoveryEnvironment
+TaskName                                 Next Run Time          Status
+======================================== ====================== ===============
+VerifyWinRE                              N/A                    Disabled
+
+Folder: \Microsoft\Windows\Registry
+TaskName                                 Next Run Time          Status
+======================================== ====================== ===============
+RegIdleBackup                            N/A                    Ready
+
+Folder: \Microsoft\Windows\RemoteAssistance
+TaskName                                 Next Run Time          Status
+======================================== ====================== ===============
+RemoteAssistanceTask                     N/A                    Ready
+
+Folder: \Microsoft\Windows\Security
+TaskName                                 Next Run Time          Status
+======================================== ====================== ===============
+INFO: There are no scheduled tasks presently available at your access level.
+
+Folder: \Microsoft\Windows\Security\Pwdless
+TaskName                                 Next Run Time          Status
+======================================== ====================== ===============
+IntelligentPwdlessTask                   08/11/2025 3:00:00 am  Ready
+
+Folder: \Microsoft\Windows\Servicing
+TaskName                                 Next Run Time          Status
+======================================== ====================== ===============
+StartComponentCleanup                    N/A                    Ready
+
+Folder: \Microsoft\Windows\SharedPC
+TaskName                                 Next Run Time          Status
+======================================== ====================== ===============
+Account Cleanup                          N/A                    Disabled
+
+Folder: \Microsoft\Windows\Shell
+TaskName                                 Next Run Time          Status
+======================================== ====================== ===============
+CreateObjectTask                         N/A                    Ready
+FamilySafetyMonitor                      N/A                    Ready
+FamilySafetyRefreshTask                  N/A                    Ready
+IndexerAutomaticMaintenance              N/A                    Ready
+ThemeAssetTask_SyncFODState              N/A                    Disabled
+ThemesSyncedImageDownload                N/A                    Ready
+UpdateUserPictureTask                    N/A                    Ready
+
+Folder: \Microsoft\Windows\SoftwareProtectionPlatform
+TaskName                                 Next Run Time          Status
+======================================== ====================== ===============
+SvcRestartTask                           14/10/2125 7:07:06 pm  Ready
+SvcRestartTaskLogon                      N/A                    Disabled
+SvcRestartTaskNetwork                    N/A                    Disabled
+SvcTrigger                               N/A                    Ready
+
+Folder: \Microsoft\Windows\SpacePort
+TaskName                                 Next Run Time          Status
+======================================== ====================== ===============
+SpaceAgentTask                           N/A                    Ready
+SpaceManagerTask                         N/A                    Ready
+
+Folder: \Microsoft\Windows\Speech
+TaskName                                 Next Run Time          Status
+======================================== ====================== ===============
+SpeechModelDownloadTask                  08/11/2025 12:02:01 am Ready
+
+Folder: \Microsoft\Windows\StateRepository
+TaskName                                 Next Run Time          Status
+======================================== ====================== ===============
+MaintenanceTasks                         N/A                    Ready
+
+Folder: \Microsoft\Windows\Storage Tiers Management
+TaskName                                 Next Run Time          Status
+======================================== ====================== ===============
+Storage Tiers Management Initialization  N/A                    Ready
+Storage Tiers Optimization               N/A                    Disabled
+
+Folder: \Microsoft\Windows\Subscription
+TaskName                                 Next Run Time          Status
+======================================== ====================== ===============
+EnableLicenseAcquisition                 N/A                    Ready
+LicenseAcquisition                       N/A                    Disabled
+
+Folder: \Microsoft\Windows\Sysmain
+TaskName                                 Next Run Time          Status
+======================================== ====================== ===============
+HybridDriveCachePrepopulate              N/A                    Disabled
+HybridDriveCacheRebalance                N/A                    Disabled
+ResPriStaticDbSync                       N/A                    Ready
+WsSwapAssessmentTask                     N/A                    Ready
+
+Folder: \Microsoft\Windows\SystemRestore
+TaskName                                 Next Run Time          Status
+======================================== ====================== ===============
+SR                                       N/A                    Ready
+
+Folder: \Microsoft\Windows\Task Manager
+TaskName                                 Next Run Time          Status
+======================================== ====================== ===============
+Interactive                              N/A                    Ready
+
+Folder: \Microsoft\Windows\TextServicesFramework
+TaskName                                 Next Run Time          Status
+======================================== ====================== ===============
+MsCtfMonitor                             N/A                    Ready
+
+Folder: \Microsoft\Windows\Time Synchronization
+TaskName                                 Next Run Time          Status
+======================================== ====================== ===============
+ForceSynchronizeTime                     N/A                    Ready
+SynchronizeTime                          N/A                    Ready
+
+Folder: \Microsoft\Windows\Time Zone
+TaskName                                 Next Run Time          Status
+======================================== ====================== ===============
+SynchronizeTimeZone                      N/A                    Ready
+
+Folder: \Microsoft\Windows\TPM
+TaskName                                 Next Run Time          Status
+======================================== ====================== ===============
+Tpm-HASCertRetr                          N/A                    Ready
+Tpm-Maintenance                          N/A                    Ready
+
+Folder: \Microsoft\Windows\UNP
+TaskName                                 Next Run Time          Status
+======================================== ====================== ===============
+RunUpdateNotificationMgr                 N/A                    Disabled
+
+Folder: \Microsoft\Windows\UpdateOrchestrator
+TaskName                                 Next Run Time          Status
+======================================== ====================== ===============
+Report policies                          N/A                    Ready
+Schedule Maintenance Work                N/A                    Disabled
+Schedule Scan                            08/11/2025 1:10:23 am  Ready
+Schedule Scan Static Task                N/A                    Ready
+Schedule Wake To Work                    N/A                    Disabled
+Schedule Work                            N/A                    Disabled
+Start Oobe Expedite Work                 N/A                    Ready
+StartOobeAppsScanAfterUpdate             N/A                    Ready
+StartOobeAppsScan_LicenseAccepted        N/A                    Ready
+USO_UxBroker                             08/11/2025 7:55:55 am  Ready
+UUS Failover Task                        N/A                    Ready
+
+Folder: \Microsoft\Windows\UPnP
+TaskName                                 Next Run Time          Status
+======================================== ====================== ===============
+UPnPHostConfig                           N/A                    Ready
+
+Folder: \Microsoft\Windows\USB
+TaskName                                 Next Run Time          Status
+======================================== ====================== ===============
+Usb-Notifications                        N/A                    Ready
+
+Folder: \Microsoft\Windows\User Profile Service
+TaskName                                 Next Run Time          Status
+======================================== ====================== ===============
+HiveUploadTask                           N/A                    Disabled
+
+Folder: \Microsoft\Windows\WaaSMedic
+TaskName                                 Next Run Time          Status
+======================================== ====================== ===============
+DeferredWork                             N/A                    Disabled
+PerformRemediation                       09/11/2025 5:45:27 am  Ready
+
+Folder: \Microsoft\Windows\WCM
+TaskName                                 Next Run Time          Status
+======================================== ====================== ===============
+WiFiTask                                 N/A                    Ready
+
+Folder: \Microsoft\Windows\WDI
+TaskName                                 Next Run Time          Status
+======================================== ====================== ===============
+ResolutionHost                           N/A                    Ready
+
+Folder: \Microsoft\Windows\Windows Defender
+TaskName                                 Next Run Time          Status
+======================================== ====================== ===============
+Windows Defender Cache Maintenance       N/A                    Ready
+Windows Defender Cleanup                 N/A                    Ready
+Windows Defender Scheduled Scan          N/A                    Ready
+Windows Defender Verification            N/A                    Ready
+
+Folder: \Microsoft\Windows\Windows Error Reporting
+TaskName                                 Next Run Time          Status
+======================================== ====================== ===============
+QueueReporting                           N/A                    Disabled
+
+Folder: \Microsoft\Windows\Windows Filtering Platform
+TaskName                                 Next Run Time          Status
+======================================== ====================== ===============
+BfeOnServiceStartTypeChange              N/A                    Ready
+
+Folder: \Microsoft\Windows\Windows Media Sharing
+TaskName                                 Next Run Time          Status
+======================================== ====================== ===============
+UpdateLibrary                            N/A                    Ready
+
+Folder: \Microsoft\Windows\WindowsColorSystem
+TaskName                                 Next Run Time          Status
+======================================== ====================== ===============
+Calibration Loader                       N/A                    Ready
+
+Folder: \Microsoft\Windows\WindowsUpdate
+TaskName                                 Next Run Time          Status
+======================================== ====================== ===============
+Refresh Group Policy Cache               N/A                    Ready
+Scheduled Start                          N/A                    Ready
+
+Folder: \Microsoft\Windows\Wininet
+TaskName                                 Next Run Time          Status
+======================================== ====================== ===============
+CacheTask                                N/A                    Running
+
+Folder: \Microsoft\Windows\WlanSvc
+TaskName                                 Next Run Time          Status
+======================================== ====================== ===============
+CDSSync                                  N/A                    Ready
+MoProfileManagement                      N/A                    Ready
+
+Folder: \Microsoft\Windows\WOF
+TaskName                                 Next Run Time          Status
+======================================== ====================== ===============
+WIM-Hash-Management                      N/A                    Ready
+WIM-Hash-Validation                      N/A                    Disabled
+
+Folder: \Microsoft\Windows\Work Folders
+TaskName                                 Next Run Time          Status
+======================================== ====================== ===============
+Work Folders Logon Synchronization       N/A                    Ready
+Work Folders Maintenance Work            N/A                    Ready
+
+Folder: \Microsoft\Windows\Workplace Join
+TaskName                                 Next Run Time          Status
+======================================== ====================== ===============
+Automatic-Device-Join                    N/A                    Disabled
+Device-Sync                              N/A                    Disabled
+Recovery-Check                           N/A                    Disabled
+
+Folder: \Microsoft\Windows\WwanSvc
+TaskName                                 Next Run Time          Status
+======================================== ====================== ===============
+NotificationTask                         N/A                    Ready
+OobeDiscovery                            N/A                    Ready
+
+Folder: \Microsoft\XblGameSave
+TaskName                                 Next Run Time          Status
+======================================== ====================== ===============
+XblGameSaveTask                          N/A                    Ready
+
+Folder: \Mozilla
+TaskName                                 Next Run Time          Status
+======================================== ====================== ===============
+Firefox Background Update S-1-5-21-39868 08/11/2025 2:08:48 am  Ready
+Firefox Default Browser Agent 308046B0AF 08/11/2025 3:26:14 pm  Ready
+
+C:\Windows\System32>schtasks /create /tn "TaskAuto" /tr "notepad.exe" /sc minute /mo 1 /st 03:00
+SUCCESS: The scheduled task "TaskAuto" has successfully been created.
+
+C:\Windows\System32>schtasks /change /tn "TaskAuto" /ri hourly
+ERROR: Invalid value specified for /RI (valid range is 0-599940 minutes).
+
+C:\Windows\System32>schtasks /run /tn "TaskAuto"
+SUCCESS: Attempted to run the scheduled task "TaskAuto".
+
+C:\Windows\System32>schtasks /create /tn "TaskAuto" /tr "notepad.exe" /sc hourly /mo 1 /st 03:00 /et 07:00
+WARNING: The task name "TaskAuto" already exists. Do you want to replace it (Y/N)? Y
+SUCCESS: The scheduled task "TaskAuto" has successfully been created.
+
+C:\Windows\System32>schtasks /delete /tn "TaskAuto"
+WARNING: Are you sure you want to remove the task "TaskAuto" (Y/N)? Y
+SUCCESS: The scheduled task "TaskAuto" was successfully deleted.
+
+C:\Windows\System32>
